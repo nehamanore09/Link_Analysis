@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+pydantic
+httpx
+beautifulsoup4
+google-genai
+groq
+python-dotenv
+pytest
