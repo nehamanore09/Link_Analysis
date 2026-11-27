@@ -60,15 +60,8 @@ GROQ_API_KEY=your_groq_api_key_here
 - **Swagger UI Documentation:** `http://localhost:4000/docs`
 - **Analysis Endpoint:** `POST http://localhost:4000/link-analysis`
 
-### 5. Run Automated Tests
 
-```bash
-pytest
-```
-
----
-
-## Section 6: LLM Platform & Model Research – Cost, Speed & Accuracy
+## Section 5: LLM Platform & Model Research – Cost, Speed & Accuracy
 
 ### A. LLM Platform Comparison
 
