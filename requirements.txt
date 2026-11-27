@@ -7,3 +7,4 @@ google-genai
 groq
 python-dotenv
 pytest
+streamlit
