@@ -1,13 +1,18 @@
+
+
 from fastapi import FastAPI
 from app.schemas import AnalysisRequest, AnalysisResponse
 from app.scraper import fetch_and_extract_website
 from app.llm_service import analyze_website_with_llm
+
 
 app = FastAPI(
     title="AI-Powered Website Link Analysis API",
     description="Analyzes a website URL using an LLM to generate competitor, search query, SEO, service, and audience insights.",
     version="1.0.0",
 )
+
+
 
 @app.get("/health")
 def health_check():
@@ -32,5 +37,7 @@ async def analyze_link(request: AnalysisRequest):
         brand=llm_result.brand,
         analysis=llm_result.analysis,
     )
+
+
 
 
