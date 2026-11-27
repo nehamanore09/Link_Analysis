@@ -52,7 +52,9 @@ GROQ_API_KEY=your_groq_api_key_here
 ### 4. Start the Server
 
 ```bash
-uvicorn app.main:app --host 0.0.0.0 --port 4000
+• FastAPI Backend: uvicorn app.main:app --host 0.0.0.0 --port 4000 (Docs at http://localhost:4000/docs)
+• Streamlit Dashboard: streamlit run streamlit/frontend.py (http://localhost:8501)
+
 ```
 
 - **Swagger UI Documentation:** `http://localhost:4000/docs`
